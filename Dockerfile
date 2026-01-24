@@ -7,7 +7,6 @@ RUN yarn install --frozen-lockfile
 COPY . .
 
 # Generate Prisma client BEFORE build
-RUN npx prisma generate
 
 RUN yarn build
 
